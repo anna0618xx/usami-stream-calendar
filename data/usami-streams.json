@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T02:46:02.167931+00:00",
+  "generatedAt": "2026-11-28T16:56:46.962920+00:00",
   "channelId": "UCambvP8yxNDot4FzQc9cgiw",
   "streams": [
     {
@@ -14443,6 +14443,30 @@
       "title": "【Cursed Companions】にじさんじバスターズの方々と協力ホラゲー【宇佐美リト/にじさんじ】",
       "start": "2026-11-26T12:05:21Z",
       "end": "2026-11-26T14:03:34Z",
+      "status": "ended",
+      "kind": "stream",
+      "channelId": "UCambvP8yxNDot4FzQc9cgiw",
+      "channel": "宇佐美リト / Usami Rito【にじさんじ】",
+      "channelType": "self",
+      "source": "youtube"
+    },
+    {
+      "videoId": "mNo_C2zKFkA",
+      "title": "【人生ゲーム for Nintendo Switch】オリエンスはどう生きる？ガチ人生ドキュメンタリー【 Oriens / にじさんじ 】",
+      "start": "2026-11-27T11:07:03Z",
+      "end": "2026-11-27T15:07:43Z",
+      "status": "ended",
+      "kind": "stream",
+      "channelId": "UCwNNw9kUM-Bo0n2ktXOPB7Q",
+      "channel": "Oriensオリエンス【にじさんじ】",
+      "channelType": "collab",
+      "source": "nijisanji-wiki"
+    },
+    {
+      "videoId": "istcDJTdGgc",
+      "title": "【Apex Legends】マッスルでオーダーした方々と 佐伯イッテツ 叢雲カゲツ ※告知ある【宇佐美リト/にじさんじ】",
+      "start": "2026-11-28T12:04:15Z",
+      "end": "2026-11-28T14:15:02Z",
       "status": "ended",
       "kind": "stream",
       "channelId": "UCambvP8yxNDot4FzQc9cgiw",
