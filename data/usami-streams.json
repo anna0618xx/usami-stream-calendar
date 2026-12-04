@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T10:19:56.754689+00:00",
+  "generatedAt": "2026-12-04T10:19:16.485542+00:00",
   "channelId": "UCambvP8yxNDot4FzQc9cgiw",
   "streams": [
     {
@@ -14504,6 +14504,42 @@
       "start": "2026-12-02T14:00:41Z",
       "end": "2026-12-02T18:20:00Z",
       "status": "ended",
+      "kind": "stream",
+      "channelId": "UCambvP8yxNDot4FzQc9cgiw",
+      "channel": "宇佐美リト / Usami Rito【にじさんじ】",
+      "channelType": "self",
+      "source": "youtube"
+    },
+    {
+      "videoId": "-LeJ6VWTA9s",
+      "title": "【 スト6 】第1回目隠しスト6選手権！！！【 宇佐美リト / 伊波ライ / 榊ネス / 皇れお / にじさんじ 】",
+      "start": "2026-12-03T10:59:06Z",
+      "end": "2026-12-03T12:53:52Z",
+      "status": "ended",
+      "kind": "stream",
+      "channelId": "UCcYrL_GQe8X8K2ARhw_Syww",
+      "channel": "皇れお / Sumeragi Reo【にじさんじ】",
+      "channelType": "collab",
+      "source": "nijisanji-wiki"
+    },
+    {
+      "videoId": "Yw1QSVxaAnc",
+      "title": "【LoL】エメラルドいきだーーーーーい【宇佐美リト/にじさんじ】",
+      "start": "2026-12-03T14:10:26Z",
+      "end": "2026-12-04T00:21:22Z",
+      "status": "ended",
+      "kind": "stream",
+      "channelId": "UCambvP8yxNDot4FzQc9cgiw",
+      "channel": "宇佐美リト / Usami Rito【にじさんじ】",
+      "channelType": "self",
+      "source": "youtube"
+    },
+    {
+      "videoId": "ah9ZUb5Msog",
+      "title": "【ゼルダの伝説 時のオカリナ】Switch2版！ほぼ初見プレイ！ #5 【宇佐美リト/にじさんじ】",
+      "start": "2026-12-04T13:10:00Z",
+      "end": null,
+      "status": "upcoming",
       "kind": "stream",
       "channelId": "UCambvP8yxNDot4FzQc9cgiw",
       "channel": "宇佐美リト / Usami Rito【にじさんじ】",
