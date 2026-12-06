@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T01:45:35.868134+00:00",
+  "generatedAt": "2026-12-06T17:14:21.654732+00:00",
   "channelId": "UCambvP8yxNDot4FzQc9cgiw",
   "streams": [
     {
@@ -14539,6 +14539,18 @@
       "title": "【ゼルダの伝説 時のオカリナ】Switch2版！ほぼ初見プレイ！ #5 【宇佐美リト/にじさんじ】",
       "start": "2026-12-04T13:11:41Z",
       "end": "2026-12-04T17:02:56Z",
+      "status": "ended",
+      "kind": "stream",
+      "channelId": "UCambvP8yxNDot4FzQc9cgiw",
+      "channel": "宇佐美リト / Usami Rito【にじさんじ】",
+      "channelType": "self",
+      "source": "youtube"
+    },
+    {
+      "videoId": "agPM6KM8sXw",
+      "title": "【ハイシン】部屋紹介ライブするぜ【宇佐美リト/にじさんじ】",
+      "start": "2026-12-06T11:00:17Z",
+      "end": "2026-12-06T12:28:53Z",
       "status": "ended",
       "kind": "stream",
       "channelId": "UCambvP8yxNDot4FzQc9cgiw",
