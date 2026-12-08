@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T21:57:25.641821+00:00",
+  "generatedAt": "2026-12-08T20:33:08.131230+00:00",
   "channelId": "UCambvP8yxNDot4FzQc9cgiw",
   "streams": [
     {
@@ -14563,6 +14563,18 @@
       "title": "【LoL】ゲリラですこれエメラルドあるかもしれません【宇佐美リト/にじさんじ】",
       "start": "2026-12-07T06:33:07Z",
       "end": "2026-12-07T15:11:10Z",
+      "status": "ended",
+      "kind": "stream",
+      "channelId": "UCambvP8yxNDot4FzQc9cgiw",
+      "channel": "宇佐美リト / Usami Rito【にじさんじ】",
+      "channelType": "self",
+      "source": "youtube"
+    },
+    {
+      "videoId": "s9PdAS0bKxw",
+      "title": "【Potato Please】ひたすらジャガイモの皮を剥いて剥いて剥きまくる【宇佐美リト/にじさんじ】",
+      "start": "2026-12-08T11:01:11Z",
+      "end": "2026-12-08T15:49:00Z",
       "status": "ended",
       "kind": "stream",
       "channelId": "UCambvP8yxNDot4FzQc9cgiw",
