@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:46:48.196570+00:00",
+  "generatedAt": "2026-12-16T18:58:56.899043+00:00",
   "channelId": "UCambvP8yxNDot4FzQc9cgiw",
   "streams": [
     {
@@ -14659,6 +14659,18 @@
       "title": "【VCR STORY】お初！深夜に散歩させて頂く【宇佐美リト/にじさんじ】",
       "start": "2026-12-15T15:31:18Z",
       "end": "2026-12-15T18:02:54Z",
+      "status": "ended",
+      "kind": "stream",
+      "channelId": "UCambvP8yxNDot4FzQc9cgiw",
+      "channel": "宇佐美リト / Usami Rito【にじさんじ】",
+      "channelType": "self",
+      "source": "youtube"
+    },
+    {
+      "videoId": "Ck5ASYS3j0Q",
+      "title": "【VCR STORY】日々バルクアップ【宇佐美リト/にじさんじ】",
+      "start": "2026-12-16T12:05:53Z",
+      "end": "2026-12-16T16:04:51Z",
       "status": "ended",
       "kind": "stream",
       "channelId": "UCambvP8yxNDot4FzQc9cgiw",
