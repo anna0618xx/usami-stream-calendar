@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T05:18:12.314920+00:00",
+  "generatedAt": "2026-12-16T03:46:48.196570+00:00",
   "channelId": "UCambvP8yxNDot4FzQc9cgiw",
   "streams": [
     {
@@ -14645,14 +14645,26 @@
     {
       "videoId": "eWLJDP7-Q6M",
       "title": "【#にじパーティランド】みんなでなかよくレッツパーティ！サンリオ パーティランド！【宇佐美リト/ルンルン/周央サンゴ】",
-      "start": "2026-12-15T13:00:00Z",
-      "end": null,
-      "status": "upcoming",
+      "start": "2026-12-15T12:59:28Z",
+      "end": "2026-12-15T14:31:37Z",
+      "status": "ended",
       "kind": "stream",
       "channelId": "UCL_O_HXgLJx3Auteer0n0pA",
       "channel": "周央 サンゴ / Suo Sango【にじさんじ】",
       "channelType": "collab",
       "source": "nijisanji-wiki"
+    },
+    {
+      "videoId": "2zh0YB-mKLE",
+      "title": "【VCR STORY】お初！深夜に散歩させて頂く【宇佐美リト/にじさんじ】",
+      "start": "2026-12-15T15:31:18Z",
+      "end": "2026-12-15T18:02:54Z",
+      "status": "ended",
+      "kind": "stream",
+      "channelId": "UCambvP8yxNDot4FzQc9cgiw",
+      "channel": "宇佐美リト / Usami Rito【にじさんじ】",
+      "channelType": "self",
+      "source": "youtube"
     },
     {
       "videoId": "xktLuBN3nxM",
