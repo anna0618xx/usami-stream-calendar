@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T14:37:30.243408+00:00",
+  "generatedAt": "2026-12-20T23:40:02.945356+00:00",
   "channelId": "UCambvP8yxNDot4FzQc9cgiw",
   "streams": [
     {
@@ -14695,6 +14695,18 @@
       "title": "【VCR STORY】今のところ筋トレして歩いてるだけの大男【宇佐美リト/にじさんじ】",
       "start": "2026-12-19T11:30:33Z",
       "end": "2026-12-19T16:54:24Z",
+      "status": "ended",
+      "kind": "stream",
+      "channelId": "UCambvP8yxNDot4FzQc9cgiw",
+      "channel": "宇佐美リト / Usami Rito【にじさんじ】",
+      "channelType": "self",
+      "source": "youtube"
+    },
+    {
+      "videoId": "218bvNqniYs",
+      "title": "【VCR STORY】おい！新しいジムできたらしいぜ！？【宇佐美リト/にじさんじ】",
+      "start": "2026-12-20T15:23:26Z",
+      "end": "2026-12-20T17:25:45Z",
       "status": "ended",
       "kind": "stream",
       "channelId": "UCambvP8yxNDot4FzQc9cgiw",
