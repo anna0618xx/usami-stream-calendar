@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:40:02.945356+00:00",
+  "generatedAt": "2026-12-21T17:58:07.840697+00:00",
   "channelId": "UCambvP8yxNDot4FzQc9cgiw",
   "streams": [
     {
@@ -14708,6 +14708,30 @@
       "start": "2026-12-20T15:23:26Z",
       "end": "2026-12-20T17:25:45Z",
       "status": "ended",
+      "kind": "stream",
+      "channelId": "UCambvP8yxNDot4FzQc9cgiw",
+      "channel": "宇佐美リト / Usami Rito【にじさんじ】",
+      "channelType": "self",
+      "source": "youtube"
+    },
+    {
+      "videoId": "A8rW30zdcls",
+      "title": "【恐応研式 恐怖診断】自分専用のホラーがきても腰は抜かさない【宇佐美リト/にじさんじ】",
+      "start": "2026-12-21T11:00:39Z",
+      "end": "2026-12-21T12:54:13Z",
+      "status": "ended",
+      "kind": "stream",
+      "channelId": "UCambvP8yxNDot4FzQc9cgiw",
+      "channel": "宇佐美リト / Usami Rito【にじさんじ】",
+      "channelType": "self",
+      "source": "youtube"
+    },
+    {
+      "videoId": "4tNVCgEH3P8",
+      "title": "【ONE PIECEカードゲーム】祝！新スタートデッキ発売！ワンピカードやろうぜ！！！ 長尾さん チャイカさん【宇佐美リト/にじさんじ】",
+      "start": "2026-12-22T11:00:00Z",
+      "end": null,
+      "status": "upcoming",
       "kind": "stream",
       "channelId": "UCambvP8yxNDot4FzQc9cgiw",
       "channel": "宇佐美リト / Usami Rito【にじさんじ】",
