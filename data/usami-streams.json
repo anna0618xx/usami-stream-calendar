@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:32:31.722072+00:00",
+  "generatedAt": "2026-12-23T15:50:47.013726+00:00",
   "channelId": "UCambvP8yxNDot4FzQc9cgiw",
   "streams": [
     {
@@ -14737,6 +14737,30 @@
       "channel": "宇佐美リト / Usami Rito【にじさんじ】",
       "channelType": "self",
       "source": "youtube"
+    },
+    {
+      "videoId": "pKZnf-Hyyfg",
+      "title": "【スト6】どっちが悪いか今日も言ってみましょうーーーー！！！！【宇佐美リト/にじさんじ】",
+      "start": "2026-12-23T05:34:00Z",
+      "end": "2026-12-23T09:23:25Z",
+      "status": "ended",
+      "kind": "stream",
+      "channelId": "UCambvP8yxNDot4FzQc9cgiw",
+      "channel": "宇佐美リト / Usami Rito【にじさんじ】",
+      "channelType": "self",
+      "source": "youtube"
+    },
+    {
+      "videoId": "VtZGLoL-Rlg",
+      "title": "【すごく】こたつと相性がいい配信【Oriens/にじさんじ】",
+      "start": "2026-12-23T11:00:09Z",
+      "end": "2026-12-23T12:14:25Z",
+      "status": "ended",
+      "kind": "stream",
+      "channelId": "UCwNNw9kUM-Bo0n2ktXOPB7Q",
+      "channel": "Oriensオリエンス【にじさんじ】",
+      "channelType": "collab",
+      "source": "nijisanji-wiki"
     }
   ]
 }
