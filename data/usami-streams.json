@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T00:20:37.958801+00:00",
+  "generatedAt": "2026-12-25T15:47:50.088719+00:00",
   "channelId": "UCambvP8yxNDot4FzQc9cgiw",
   "streams": [
     {
@@ -14761,6 +14761,18 @@
       "channel": "Oriensオリエンス【にじさんじ】",
       "channelType": "collab",
       "source": "nijisanji-wiki"
+    },
+    {
+      "videoId": "w--zCML1-8o",
+      "title": "【雑談ラジオ】#にじ24ラジオ でリトとマナはべしゃりたい with 緋八マナ【宇佐美リト/にじさんじ】",
+      "start": "2026-12-26T17:30:00Z",
+      "end": null,
+      "status": "upcoming",
+      "kind": "stream",
+      "channelId": "UCambvP8yxNDot4FzQc9cgiw",
+      "channel": "宇佐美リト / Usami Rito【にじさんじ】",
+      "channelType": "self",
+      "source": "youtube"
     }
   ]
 }
