@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:22:46.870678+00:00",
+  "generatedAt": "2026-12-30T16:15:18.687484+00:00",
   "channelId": "UCambvP8yxNDot4FzQc9cgiw",
   "streams": [
     {
@@ -14803,6 +14803,18 @@
       "title": "【Among Us】にじさんじの方々とお久しぶりのアモアス【宇佐美リト/にじさんじ】",
       "start": "2026-12-29T12:01:06Z",
       "end": "2026-12-29T14:31:44Z",
+      "status": "ended",
+      "kind": "stream",
+      "channelId": "UCambvP8yxNDot4FzQc9cgiw",
+      "channel": "宇佐美リト / Usami Rito【にじさんじ】",
+      "channelType": "self",
+      "source": "youtube"
+    },
+    {
+      "videoId": "uW8llO41mH8",
+      "title": "【LoL】ｴﾒﾗﾙﾄﾞｴﾒﾗﾙﾄﾞｴﾒﾗﾙﾄﾞ【宇佐美リト/にじさんじ】",
+      "start": "2026-12-30T02:48:20Z",
+      "end": "2026-12-30T06:55:04Z",
       "status": "ended",
       "kind": "stream",
       "channelId": "UCambvP8yxNDot4FzQc9cgiw",
