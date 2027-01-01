@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T01:26:45.383283+00:00",
+  "generatedAt": "2027-01-01T16:47:04.698760+00:00",
   "channelId": "UCambvP8yxNDot4FzQc9cgiw",
   "streams": [
     {
@@ -14816,6 +14816,18 @@
       "start": "2026-12-30T02:48:20Z",
       "end": "2026-12-30T06:55:04Z",
       "status": "ended",
+      "kind": "stream",
+      "channelId": "UCambvP8yxNDot4FzQc9cgiw",
+      "channel": "宇佐美リト / Usami Rito【にじさんじ】",
+      "channelType": "self",
+      "source": "youtube"
+    },
+    {
+      "videoId": "G8L-gmUiF-4",
+      "title": "【2027】あけましておめでとう！！！！！！【宇佐美リト/にじさんじ】",
+      "start": "2027-01-01T15:30:13Z",
+      "end": null,
+      "status": "live",
       "kind": "stream",
       "channelId": "UCambvP8yxNDot4FzQc9cgiw",
       "channel": "宇佐美リト / Usami Rito【にじさんじ】",
