@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T01:15:07.977805+00:00",
+  "generatedAt": "2027-01-02T15:27:02.928258+00:00",
   "channelId": "UCambvP8yxNDot4FzQc9cgiw",
   "streams": [
     {
@@ -14828,6 +14828,18 @@
       "start": "2027-01-01T15:30:13Z",
       "end": "2027-01-01T17:03:28Z",
       "status": "ended",
+      "kind": "stream",
+      "channelId": "UCambvP8yxNDot4FzQc9cgiw",
+      "channel": "宇佐美リト / Usami Rito【にじさんじ】",
+      "channelType": "self",
+      "source": "youtube"
+    },
+    {
+      "videoId": "jPeYmyIx3_g",
+      "title": "【BIOHAZARD RE:2】ほぼ完全初見のバイオRE2を実況プレイ #1【宇佐美リト/にじさんじ】",
+      "start": "2027-01-02T10:00:23Z",
+      "end": null,
+      "status": "live",
       "kind": "stream",
       "channelId": "UCambvP8yxNDot4FzQc9cgiw",
       "channel": "宇佐美リト / Usami Rito【にじさんじ】",
